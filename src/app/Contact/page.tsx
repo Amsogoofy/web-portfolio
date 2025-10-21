@@ -186,7 +186,7 @@ export default function Contact() {
 
       {/* Optional: Add a footer here if this page doesn't use the global layout footer */}
        {/* <footer className="mt-16 text-center text-white/50 text-sm">
-         <p>&copy; {new Date().getFullYear()} Lauvigne Lumeda. All rights reserved.</p>
+         <p>&copy; {new Date().getFullYear()} Droom_2. All rights reserved.</p>
        </footer> */}
     </main>
   );
