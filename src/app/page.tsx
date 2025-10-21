@@ -3,14 +3,12 @@
 "use client"
 
 import React from "react"; // Removed useState
-import Image from "next/image"; // Keep Image for CircularText section
 
 // Import your components and blocks
 // Removed GooeyNav import
 import BlurText from "@/blocks/TextAnimations/BlurText/BlurText";
 import TrueFocus from "@/blocks/TextAnimations/TrueFocus/TrueFocus";
 import Threads from "@/blocks/Backgrounds/Threads/Threads";
-import CircularText from "@/blocks/TextAnimations/CircularText/CircularText";
 // ScrollReveal is imported but not used in the provided code snippet, keep if used elsewhere
 // import ScrollReveal from "@/blocks/TextAnimations/ScrollReveal/ScrollReveal";
 import TiltedCard from "@/blocks/Components/TiltedCard/TiltedCard";
@@ -187,21 +185,6 @@ export default function Home() {
           }
         `}</style>
 
-        <div className="w-full items-center mt-8 mb-4 relative h-[300px] hidden md:block">
-          <CircularText
-            text="SCROLL-DOWN*SCROLL-DOWN*"
-            onHover="slowDown"
-            spinDuration={5}
-            className="absolute left-45 bottom-10"
-          />
-          <Image
-            src="/logo/lauv-logo.svg"
-            alt="Lauv Logo"
-            width={20}
-            height={20}
-            className="m-10 transition-all duration-300 hover:scale-150 hover:rotate-10 hover:brightness-125 absolute left-44 bottom-9"
-          />
-        </div>
 
         <div className="flex-grow flex flex-col md:flex-row items-center justify-center w-full md:w-9xl md:mt-35 mt-10 md:space-x-50 space-x-0">
           {/* Tech Stack Section Start */}
