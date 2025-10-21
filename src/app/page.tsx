@@ -159,7 +159,7 @@ export default function Home() {
 
         <div className="font-bold text-center opacity-0 animate-fadeIn mt-1 md:mt-3">
           <TrueFocus
-            sentence="Developer   Creator   Solopreneur"
+            sentence="Developer   Creator"
             manualMode={true}
             blurAmount={5}
             borderColor="cyan"
