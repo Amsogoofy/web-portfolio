@@ -3,14 +3,12 @@
 "use client"
 
 import React from "react"; // Removed useState
-import Image from "next/image"; // Keep Image for CircularText section
 
 // Import your components and blocks
 // Removed GooeyNav import
 import BlurText from "@/blocks/TextAnimations/BlurText/BlurText";
 import TrueFocus from "@/blocks/TextAnimations/TrueFocus/TrueFocus";
 import Threads from "@/blocks/Backgrounds/Threads/Threads";
-import CircularText from "@/blocks/TextAnimations/CircularText/CircularText";
 // ScrollReveal is imported but not used in the provided code snippet, keep if used elsewhere
 // import ScrollReveal from "@/blocks/TextAnimations/ScrollReveal/ScrollReveal";
 import TiltedCard from "@/blocks/Components/TiltedCard/TiltedCard";
@@ -148,7 +146,7 @@ export default function Home() {
         {/* ... other main content elements ... */}
         <div className="w-full flex justify-center items-center my-4 md:mt-15 text-center font-bold relative px-4 md:px-0">
           <BlurText
-            text="Lauvigne Lumeda"
+            text="Droom_2"
             delay={150}
             animateBy="letters"
             direction="top"
@@ -159,7 +157,7 @@ export default function Home() {
 
         <div className="font-bold text-center opacity-0 animate-fadeIn mt-1 md:mt-3">
           <TrueFocus
-            sentence="Developer   Creator   Solopreneur"
+            sentence="Developer   Creator"
             manualMode={true}
             blurAmount={5}
             borderColor="cyan"
@@ -187,21 +185,6 @@ export default function Home() {
           }
         `}</style>
 
-        <div className="w-full items-center mt-8 mb-4 relative h-[300px] hidden md:block">
-          <CircularText
-            text="SCROLL-DOWN*SCROLL-DOWN*"
-            onHover="slowDown"
-            spinDuration={5}
-            className="absolute left-45 bottom-10"
-          />
-          <Image
-            src="/logo/lauv-logo.svg"
-            alt="Lauv Logo"
-            width={20}
-            height={20}
-            className="m-10 transition-all duration-300 hover:scale-150 hover:rotate-10 hover:brightness-125 absolute left-44 bottom-9"
-          />
-        </div>
 
         <div className="flex-grow flex flex-col md:flex-row items-center justify-center w-full md:w-9xl md:mt-35 mt-10 md:space-x-50 space-x-0">
           {/* Tech Stack Section Start */}
@@ -264,7 +247,7 @@ export default function Home() {
               <TiltedCard
                 imageSrc="/photos/tiltedcard.svg"
                 altText="Yuyuhiei"
-                captionText="Lauvigne Lumeda" 
+                captionText="Droom_2" 
                 containerHeight="600px"
                 containerWidth="500px"
                 imageHeight="600px"
@@ -286,7 +269,7 @@ export default function Home() {
               <TiltedCard
                 imageSrc="/photos/tiltedcard.svg"
                 altText="Yuyuhiei"
-                captionText="Lauvigne Lumeda"
+                captionText="Droom_2"
                 containerHeight="400px"
                 containerWidth="300px"
                 imageHeight="400px"
@@ -346,7 +329,7 @@ export default function Home() {
 
       {/* Footer Section - Consider moving this to layout.tsx as well for consistency */}
       <footer className="flex w-full items-center justify-center p-4 border-t border-white/[.15] text-white/50 text-sm font-light mt-20"> {/* Added margin top */}
-        <p>&copy; {new Date().getFullYear()} Lauvigne Lumeda. All rights reserved.</p> {/* Updated name */}
+        <p>&copy; {new Date().getFullYear()} Droom_2. All rights reserved.</p> {/* Updated name */}
       </footer>
     </> // Closed React Fragment wrapper
     // </div> // Removed this closing tag
